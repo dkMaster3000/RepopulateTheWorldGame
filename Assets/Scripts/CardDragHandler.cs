@@ -2,7 +2,6 @@ using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.EventSystems;
 using TMPro;
-using System.Collections;
 
 public class CardDragHandler : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler, IPointerEnterHandler, IPointerExitHandler
 {
@@ -29,7 +28,6 @@ public class CardDragHandler : MonoBehaviour, IBeginDragHandler, IDragHandler, I
     public Sprite babySprite;
     public Sprite oldPersonSprite;
 
-    public Texture2D handCursor;   // Hand-Cursor (Hover)
     public Texture2D grabCursor;   // Griff-Cursor (Drag)
 
     private void Awake()
@@ -168,15 +166,16 @@ public class CardDragHandler : MonoBehaviour, IBeginDragHandler, IDragHandler, I
 
     public void OnPointerEnter(PointerEventData eventData)
     {
-        Cursor.SetCursor(handCursor, Vector2.zero, CursorMode.Auto);
-
         CharacterInfoPanel.Instance.ShowCharacterInfo(character);
     }
 
     public void OnPointerExit(PointerEventData eventData)
     {
-        Cursor.SetCursor(null, Vector2.zero, CursorMode.Auto);
-
         CharacterInfoPanel.Instance.HideCharacterInfo();
+    }
+
+    void OnDestroy()
+    {
+        Cursor.SetCursor(null, Vector2.zero, CursorMode.Auto);
     }
 }

@@ -10,6 +10,7 @@ public class SpellbookManager : MonoBehaviour
     public Button garantyMutationButton;
 
     private GameManager gameManagerInstance;
+    private PointsManager pointsManagerInstance;
 
     void Start()
     {
@@ -21,6 +22,7 @@ public class SpellbookManager : MonoBehaviour
         garantyMutationButton.onClick.AddListener(CastMutationSpell);
 
         gameManagerInstance = GameManager.Instance;
+        pointsManagerInstance = PointsManager.Instance;
     }
 
     void ToggleSpellPanel()
@@ -31,7 +33,7 @@ public class SpellbookManager : MonoBehaviour
     void CastPregnancySpell()
     {
         int cost = 75;
-        if (gameManagerInstance.UseDevotionPoints(cost))
+        if (pointsManagerInstance.UseDevotionPoints(cost))
         {
             Debug.Log("Zauber: Schwangerschaft gewirkt!");
             
@@ -48,7 +50,7 @@ public class SpellbookManager : MonoBehaviour
     void CastBirthSpell()
     {
         int cost = 25;
-        if (gameManagerInstance.UseDevotionPoints(cost))
+        if (pointsManagerInstance.UseDevotionPoints(cost))
         {
             Debug.Log("Zauber: Geburt gewirkt!");
 
@@ -65,7 +67,7 @@ public class SpellbookManager : MonoBehaviour
     void CastMutationSpell()
     {
         int cost = 105;
-        if (gameManagerInstance.UseDevotionPoints(cost))
+        if (pointsManagerInstance.UseDevotionPoints(cost))
         {
             Debug.Log("Zauber: Mutation gewirkt!");
             

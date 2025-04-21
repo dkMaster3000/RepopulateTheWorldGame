@@ -87,6 +87,7 @@ GameObject:
   - component: {fileID: 1286732327670920101}
   - component: {fileID: 7588728846491000138}
   - component: {fileID: 2155949928925243914}
+  - component: {fileID: 991504900377971245}
   m_Layer: 5
   m_Name: CharacterCard
   m_TagString: Untagged
@@ -251,8 +252,7 @@ MonoBehaviour:
   statusIcon: {fileID: 6530365487037519360}
   pregnanceSprite: {fileID: -4348763769097253658, guid: e7ec076ada874914dba6a00095f7c648, type: 3}
   babySprite: {fileID: 5328332788402992666, guid: 29a50390643b77f45971702ddb252e0e, type: 3}
-  oldPersonSprite: {fileID: -2430109876576224975, guid: f9344196f45bdd64991cdec2a095a5d9, type: 3}
-  handCursor: {fileID: 2800000, guid: 7718166e170cd7747a59a9f51ca3c61c, type: 3}
+  oldPersonSprite: {fileID: 21300000, guid: f9344196f45bdd64991cdec2a095a5d9, type: 3}
   grabCursor: {fileID: 2800000, guid: 5e1dcc26bb954bb43bf7a0a75bc72ea9, type: 3}
 --- !u!225 &2155949928925243914
 CanvasGroup:
@@ -266,6 +266,19 @@ CanvasGroup:
   m_Interactable: 1
   m_BlocksRaycasts: 1
   m_IgnoreParentGroups: 0
+--- !u!114 &991504900377971245
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3017021231462639332}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 331dccda7518f824fbb775756c8c8cab, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  handCursor: {fileID: 2800000, guid: 7718166e170cd7747a59a9f51ca3c61c, type: 3}
 --- !u!1 &3408833688911796641
 GameObject:
   m_ObjectHideFlags: 0

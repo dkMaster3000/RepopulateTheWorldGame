@@ -20,19 +20,6 @@ public class GameManager : MonoBehaviour
 
     public static GameManager Instance;
 
-    public TMP_Text currentFoodText;
-    public TMP_Text foodConsumtionText;
-    private int agilityPoints = 100;
-
-    public TMP_Text currentBrainPointsText;
-    private int brainPoints = 0;
-
-    public TMP_Text currentConstructionPointsText;
-    private int constructionPoints = 0;
-
-    public TMP_Text currentDevotionPointsText;
-    private int devotionPoints = 0;
-
     private bool garantyPregnancy = false;
     private bool garantyMutation = false; 
     private bool garantyBirth = false; 
@@ -50,11 +37,6 @@ public class GameManager : MonoBehaviour
     {
         yearNumber.text = currentYear.ToString();
         GenerateInitialCards();
-
-        UpdateFoodUI();
-        UpdateBrainUI();
-        UpdateConstructionUI();
-        UpdateDevotionnUI();
     }
 
     void GenerateInitialCards()
@@ -129,7 +111,7 @@ public class GameManager : MonoBehaviour
         currentYear++;
         yearNumber.text = currentYear.ToString();
 
-        agilityPoints -= allCards.Count;
+        PointsManager.Instance.agilityPoints -= allCards.Count;
 
         // Alle Charaktere um 1 Jahr altern lassen
         foreach (GameObject card in allCards)
@@ -191,7 +173,7 @@ public class GameManager : MonoBehaviour
         garantyMutation = false;
         garantyBirth = false;
 
-        UpdateFoodUI();
+        PointsManager.Instance.UpdateFoodUI();
     }
 
     //only througth union with male and female
@@ -303,63 +285,6 @@ public class GameManager : MonoBehaviour
         }
 
         return startPosition; // Falls kein Platz gefunden wurde, oben links spawnen
-    }
-
-
-    public void AddAgilityPoints(int amount)
-    {
-        agilityPoints += amount;
-        UpdateFoodUI();
-    }
-
-    private void UpdateFoodUI()
-    {
-        currentFoodText.text = "Food: " + agilityPoints.ToString();
-        foodConsumtionText.text = "-" + allCards.Count.ToString();
-    }
-
-    public void AddBrainPoints(int amount)
-    {
-        brainPoints += amount;
-        UpdateBrainUI();
-    }
-
-    private void UpdateBrainUI()
-    {
-        currentBrainPointsText.text = brainPoints.ToString();
-    }
-
-    public void AddConstructionPoints(int amount)
-    {
-        constructionPoints += amount;
-        UpdateConstructionUI();
-    }
-
-    private void UpdateConstructionUI()
-    {
-        currentConstructionPointsText.text = constructionPoints.ToString();
-    }
-
-    public void AddDevotionPoints(int amount)
-    {
-        devotionPoints += amount;
-        UpdateDevotionnUI();
-    }
-
-    public bool UseDevotionPoints(int cost)
-    {
-        if (devotionPoints >= cost)
-        {
-            devotionPoints -= cost;
-            UpdateDevotionnUI();
-            return true;
-        }
-        return false;
-    }
-
-    private void UpdateDevotionnUI()
-    {
-        currentDevotionPointsText.text = devotionPoints.ToString();
     }
 
     public void MakeGarantyPregnancy()

@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 7349899564925164440}
   - component: {fileID: 6613874922602260679}
   - component: {fileID: 2360294147480799710}
+  - component: {fileID: 414585732826622394}
   m_Layer: 5
   m_Name: CardDropZone
   m_TagString: Untagged
@@ -89,10 +90,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 26b76f09dd3d640478a237b081e95c30, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  highlightColor: {r: 0, g: 0.57835734, b: 0.764151, a: 1}
-  borderColor: {r: 0.78, g: 0, b: 0.60936826, a: 1}
   allowedGender: 0
   currentCard: {fileID: 0}
+  sZoneManager: {fileID: 0}
 --- !u!114 &2360294147480799710
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -108,3 +108,17 @@ MonoBehaviour:
   m_EffectColor: {r: 0, g: 0, b: 0, a: 0.5}
   m_EffectDistance: {x: 2, y: 2}
   m_UseGraphicAlpha: 1
+--- !u!114 &414585732826622394
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 16129552224916662}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ad142d3f7dbe824bb453b8ace1495e6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  highlightColor: {r: 0.6273585, g: 0.908474, b: 1, a: 1}
+  borderColor: {r: 0, g: 0.26868623, b: 0.355, a: 1}
