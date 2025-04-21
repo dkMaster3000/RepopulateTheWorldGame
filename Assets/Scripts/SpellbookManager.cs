@@ -43,7 +43,7 @@ public class SpellbookManager : MonoBehaviour
         }
         else
         {
-            Debug.Log("Nicht genug Devotion-Punkte für garantierte Schwangerschaft!");
+            Debug.Log("Nicht genug Devotion-Punkte fuer garantierte Schwangerschaft!");
         }
     }
 
@@ -60,7 +60,7 @@ public class SpellbookManager : MonoBehaviour
         }
         else
         {
-            Debug.Log("Nicht genug Devotion-Punkte für garantierte Geburt!");
+            Debug.Log("Nicht genug Devotion-Punkte fuer garantierte Geburt!");
         }
     }
 
@@ -77,7 +77,7 @@ public class SpellbookManager : MonoBehaviour
         }
         else
         {
-            Debug.Log("Nicht genug Devotion-Punkte für garantierte Mutation!");
+            Debug.Log("Nicht genug Devotion-Punkte fuer garantierte Mutation!");
         }
     }
 }
