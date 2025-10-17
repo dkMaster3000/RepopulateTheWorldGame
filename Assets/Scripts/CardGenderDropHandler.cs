@@ -33,6 +33,7 @@ public class CardGenderDropHandler : MonoBehaviour, IDropHandler
         // Karte in die Drop-Zone setzen
         droppedCard.transform.SetParent(transform, false);  // Setzt die Karte als Kind der Drop-Zone
         droppedCard.transform.position = transform.position; // Zentriert die Karte in der Zone
+        droppedCard.transform.localScale = Vector3.one;
         currentCard = droppedCard; // Speichert die Karte als die aktuelle Karte in der Zone
         cardHandler.SetDroppedOnZone(true);
 
