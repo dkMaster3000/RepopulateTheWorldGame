@@ -65,6 +65,18 @@ public class PointsManager : MonoBehaviour
         UpdateConstructionUI();
     }
 
+    public bool UseConstructionPoints(int cost)
+    {
+        if (constructionPoints >= cost)
+        {
+            constructionPoints -= cost;
+            UpdateConstructionUI();
+            return true;
+        }
+        Debug.Log("Nicht genug Construction Points!");
+        return false;
+    }
+
     private void UpdateConstructionUI()
     {
         currentConstructionPointsText.text = constructionPoints.ToString();
