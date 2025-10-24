@@ -59,6 +59,11 @@ public class PointsManager : MonoBehaviour
         currentBrainPointsText.text = brainPoints.ToString();
     }
 
+    public int GetConstructionPoints()
+    {
+        return constructionPoints;
+    }
+
     public void AddConstructionPoints(int amount)
     {
         constructionPoints += amount;
